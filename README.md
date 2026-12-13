@@ -2,7 +2,7 @@
 
 Personal portfolio of a Full Stack (MERN) Developer and Web Development Mentor.
 
-**Live:** _coming soon_
+**Live:** https://shohruhmirzo.vercel.app
 
 ![Preview](public/og.png)
 
