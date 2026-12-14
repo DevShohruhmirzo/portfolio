@@ -1,3 +1,4 @@
+import mirzotest from './assets/projects/mirzotest.webp'
 import oqtepa from './assets/projects/oqtepa.webp'
 import mern from './assets/projects/mern.webp'
 import uzmm from './assets/projects/uzmm.webp'
@@ -21,6 +22,16 @@ const GH = 'https://github.com/DevShohruhmirzo/'
 
 // `key` matches the translation keys in i18n.jsx (projects.items.<key>)
 export const PROJECTS = [
+  {
+    key: 'mirzotest',
+    title: 'MirzoTest',
+    category: 'fullstack',
+    image: mirzotest,
+    tech: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT', 'i18n'],
+    live: 'https://mirzotest.vercel.app',
+    code: GH + 'mirzotest',
+    featured: true,
+  },
   {
     key: 'oqtepa',
     title: 'Oqtepa Lavash',

@@ -67,6 +67,7 @@ const dict = {
       featured: 'Featured',
       more: 'See all repositories on GitHub',
       items: {
+        mirzotest: 'Testing platform for an IT school: timed tests in 6 subjects, live teacher dashboard and Excel reports, in three languages.',
         oqtepa: 'Fast-food ordering site with menu by category, cart, favourites and JWT authentication on a Node.js REST API.',
         exam: 'Online testing platform: pick a subject, answer questions from the database and get your result instantly.',
         mern: 'Product manager with a full CRUD REST API, Joi validation and a React (Vite) frontend.',
@@ -157,6 +158,7 @@ const dict = {
       featured: 'Asosiy',
       more: "Barcha repozitoriyalarni GitHub'da ko'rish",
       items: {
+        mirzotest: "IT maktab uchun test platformasi: 6 fandan vaqtli testlar, ustoz uchun jonli natijalar va Excel hisobot, uch tilda.",
         oqtepa: "Fast-food buyurtma sayti: kategoriya bo'yicha menyu, savatcha, sevimlilar va Node.js REST API'dagi JWT autentifikatsiya.",
         exam: "Onlayn test platformasi: fan tanlanadi, savollar bazadan chiqadi va natija darhol ko'rsatiladi.",
         mern: "To'liq CRUD REST API, Joi validatsiya va React (Vite) frontendga ega mahsulotlar boshqaruvi.",
