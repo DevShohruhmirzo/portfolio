@@ -35,6 +35,7 @@ Set these environment variables in Vercel (Project → Settings → Environment 
 | `TELEGRAM_CHAT_ID` | your chat id (get it from [@userinfobot](https://t.me/userinfobot)) |
 
 ## Contact
+- LinkedIn: [shohruhmirzo-nomonjonov](https://www.linkedin.com/in/shohruhmirzo-nomonjonov)
 - Telegram: [@Shohruhmirzo03](https://t.me/Shohruhmirzo03)
 - Email: shohruhmirzonumonjonov@gmail.com
 - GitHub: [DevShohruhmirzo](https://github.com/DevShohruhmirzo)

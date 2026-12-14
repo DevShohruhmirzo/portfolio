@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
-import { FiArrowRight, FiDownload, FiGithub, FiInstagram, FiMail, FiSend } from 'react-icons/fi'
+import { FiArrowRight, FiDownload, FiGithub, FiInstagram, FiLinkedin, FiMail, FiSend } from 'react-icons/fi'
 import { SiMongodb, SiNodedotjs, SiReact } from 'react-icons/si'
 import { useI18n } from '../i18n'
 import { CONTACT } from '../data'
@@ -94,6 +94,9 @@ export default function Hero() {
           <motion.div className="socials" variants={item} initial="hidden" animate="show" custom={1.35}>
             <a href={CONTACT.github} target="_blank" rel="noreferrer" aria-label="GitHub">
               <FiGithub />
+            </a>
+            <a href={CONTACT.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <FiLinkedin />
             </a>
             <a href={CONTACT.telegram} target="_blank" rel="noreferrer" aria-label="Telegram">
               <FiSend />

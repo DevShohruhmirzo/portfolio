@@ -12,6 +12,7 @@ export const CONTACT = {
   telegram: 'https://t.me/Shohruhmirzo03',
   telegramHandle: '@Shohruhmirzo03',
   github: 'https://github.com/DevShohruhmirzo',
+  linkedin: 'https://www.linkedin.com/in/shohruhmirzo-nomonjonov',
   instagram: 'https://instagram.com/shohruhmirzo_dev',
   cv: '/Shohruhmirzo-Nomonjonov-CV.pdf',
 }

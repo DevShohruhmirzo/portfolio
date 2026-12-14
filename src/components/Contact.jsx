@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { FiGithub, FiMail, FiMapPin, FiPhone, FiSend } from 'react-icons/fi'
+import { FiGithub, FiLinkedin, FiMail, FiMapPin, FiPhone, FiSend } from 'react-icons/fi'
 import Reveal from './Reveal'
 import { useI18n } from '../i18n'
 import { CONTACT } from '../data'
@@ -37,6 +37,7 @@ export default function Contact() {
     { icon: <FiSend />, label: 'Telegram', value: CONTACT.telegramHandle, href: CONTACT.telegram },
     { icon: <FiMail />, label: 'Email', value: CONTACT.email, href: `mailto:${CONTACT.email}` },
     { icon: <FiPhone />, label: lang === 'uz' ? 'Telefon' : 'Phone', value: CONTACT.phone, href: CONTACT.phoneHref },
+    { icon: <FiLinkedin />, label: 'LinkedIn', value: 'shohruhmirzo-nomonjonov', href: CONTACT.linkedin },
     { icon: <FiGithub />, label: 'GitHub', value: 'DevShohruhmirzo', href: CONTACT.github },
     { icon: <FiMapPin />, label: lang === 'uz' ? 'Manzil' : 'Location', value: t.about.location },
   ]
